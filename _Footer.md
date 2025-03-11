@@ -1,0 +1,1 @@
+Copyright, MIT License and a paid GNU License, GIADA studios 2018-2025, Do not republish with profit and / or revenue inccrease.
